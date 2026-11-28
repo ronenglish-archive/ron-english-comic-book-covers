@@ -310,3 +310,14 @@ main,
 @media (max-width: 980px) {
   .gallery-card { flex: 0 0 calc((100% - 16px) / 2); }
 }
+
+/* Responsive Previous/Next labels */
+@media (max-width: 980px) {
+  .work-sequence-nav .sequence-link {
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
+  }
+}
